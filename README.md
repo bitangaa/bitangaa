@@ -25,4 +25,4 @@ I am particularly interested in predictive modeling, data analytics, and machine
 ## Contact
 
 - LinkedIn: https://www.linkedin.com/in/ayden-bitanga/
-- Email: bitangaa@bc.edu
+- Email: aydenbitanga@gmail.com
